@@ -1,0 +1,34 @@
+[project]
+name = "grocery-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "alembic>=1.18.4",
+    "argon2-cffi>=25.1.0",
+    "bcrypt>=5.0.0",
+    "email-validator>=2.3.0",
+    "fastapi>=0.128.8",
+    "fastapi-mail>=1.6.1",
+    "grpcio>=1.78.0",
+    "grpcio-tools>=1.78.0",
+    "jinja2>=3.1.6",
+    "langchain>=1.2.10",
+    "langchain-groq>=1.1.2",
+    "motor>=3.7.1",
+    "passlib[argon]>=1.7.4",
+    "protobuf>=6.33.5",
+    "psycopg2-binary>=2.9.11",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.12.0",
+    "pymongo>=4.16.0",
+    "python-dotenv>=1.2.1",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.22",
+    "reportlab>=4.4.9",
+    "sqlalchemy>=2.0.46",
+    "uvicorn[standard]>=0.40.0",
+    "websockets>=16.0",
+]
